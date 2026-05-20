@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.Python
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Runtime artefacts — the dashboard tails this file at runtime; do not commit.
+agent_activity.jsonl
+*.jsonl
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Local notes / draft prompts (not part of the public project)
+plan
+plan?
+plan??
